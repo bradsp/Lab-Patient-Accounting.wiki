@@ -1,1 +1,2 @@
-Welcome to the Lab-Patient-Accounting wiki!
+[Visit the Lab Patient Accounting Documentation site here.](https://docs.labpatientaccounting.com)
+
